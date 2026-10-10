@@ -33,3 +33,6 @@ product/**/references/sources/papers/txt/
 # Private materials from people you know (supervisor feedback, meeting notes) — never publish
 product/**/references/sources/private/*
 !product/**/references/sources/private/README.md
+
+# nuwa upstream: 30-day version self-check stamp (local only)
+.last-update-check
